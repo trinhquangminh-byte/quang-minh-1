@@ -1,0 +1,77 @@
+{
+  "ten": "Dầm D1 trục 2 (ví dụ)",
+  "loai_dam": "chinh",
+  "spans": [
+    {
+      "L": 6,
+      "B_trai": 3.6,
+      "B_phai": 3.6,
+      "tuong_cao": 3.0,
+      "tuong_day": 0.22,
+      "he_so_lo_cua": 1.0,
+      "g_them": 0.0,
+      "p_them": 0.0
+    },
+    {
+      "L": 6,
+      "B_trai": 3.6,
+      "B_phai": 3.6,
+      "tuong_cao": 3.0,
+      "tuong_day": 0.22,
+      "he_so_lo_cua": 1.0,
+      "g_them": 0.0,
+      "p_them": 0.0
+    }
+  ],
+  "cx_trai": {
+    "L": 0.0,
+    "B_trai": 0.0,
+    "B_phai": 0.0,
+    "tuong_cao": 0.0,
+    "tuong_day": 0.22,
+    "he_so_lo_cua": 1.0,
+    "g_them": 0.0,
+    "p_them": 0.0
+  },
+  "cx_phai": {
+    "L": 1.2,
+    "B_trai": 1.2,
+    "B_phai": 0.0,
+    "tuong_cao": 1.0,
+    "tuong_day": 0.11,
+    "he_so_lo_cua": 1.0,
+    "g_them": 0.0,
+    "p_them": 0.0
+  },
+  "goi_trai": "khop",
+  "goi_phai": "khop",
+  "point_loads": [
+    {
+      "nhip": 1,
+      "a": 3,
+      "G": 10,
+      "P": 5
+    }
+  ],
+  "co_san": true,
+  "hs": 0.1,
+  "cong_nang": "Căn hộ: phòng ngủ, phòng khách, bếp",
+  "g_hoan_thien": 1.2,
+  "tinh_tiet_dien_T": true,
+  "loai_gach": "Gạch đặc",
+  "trat_tuong": true,
+  "be_tong": "B25",
+  "thep_doc": "CB400-V",
+  "thep_dai": "CB240-T",
+  "gamma_b1": 0.9,
+  "lop_bao_ve": 25.0,
+  "cot_rong": 0.22,
+  "tu_dong_tiet_dien": true,
+  "b": 220.0,
+  "h": 450.0,
+  "cho_phep_cot_kep": false,
+  "phuong_an_bt": "bt_bom",
+  "tinh_thep": true,
+  "tinh_van_khuon": true,
+  "so_dam_giong_nhau": 1
+}

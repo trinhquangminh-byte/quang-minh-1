@@ -1,0 +1,28 @@
+{
+  "_ghi_chu": "Số liệu vật liệu theo TCVN 5574:2018. Đơn vị MPa. phi_b_cr ứng với độ ẩm môi trường 40-75%. Hãy đối chiếu với tiêu chuẩn gốc trước khi dùng.",
+  "be_tong": {
+    "B15": {"Rb": 8.5,  "Rbt": 0.75, "Rb_ser": 11.0, "Rbt_ser": 1.10, "Eb": 24000, "phi_b_cr": 2.4},
+    "B20": {"Rb": 11.5, "Rbt": 0.90, "Rb_ser": 15.0, "Rbt_ser": 1.35, "Eb": 27500, "phi_b_cr": 2.0},
+    "B25": {"Rb": 14.5, "Rbt": 1.05, "Rb_ser": 18.5, "Rbt_ser": 1.55, "Eb": 30000, "phi_b_cr": 1.8},
+    "B30": {"Rb": 17.0, "Rbt": 1.15, "Rb_ser": 22.0, "Rbt_ser": 1.75, "Eb": 32500, "phi_b_cr": 1.6},
+    "B35": {"Rb": 19.5, "Rbt": 1.30, "Rb_ser": 25.5, "Rbt_ser": 1.95, "Eb": 34500, "phi_b_cr": 1.5},
+    "B40": {"Rb": 22.0, "Rbt": 1.40, "Rb_ser": 29.0, "Rbt_ser": 2.10, "Eb": 36000, "phi_b_cr": 1.4}
+  },
+  "cot_thep": {
+    "CB240-T": {"Rs": 210, "Rsc": 210, "Rsw": 170, "Rs_ser": 240},
+    "CB300-V": {"Rs": 260, "Rsc": 260, "Rsw": 210, "Rs_ser": 300},
+    "CB400-V": {"Rs": 350, "Rsc": 350, "Rsw": 280, "Rs_ser": 400},
+    "CB500-V": {"Rs": 435, "Rsc": 400, "Rsw": 300, "Rs_ser": 500}
+  },
+  "Es": 200000,
+  "eps_b2": 0.0035,
+  "eps_b1_red_ngan_han": 0.0015,
+  "eps_b1_red_dai_han": 0.0028,
+  "phi_b1": 0.3,
+  "phi_b2": 1.5,
+  "phi_sw": 0.75,
+  "mu_min": 0.001,
+  "nut_gioi_han_dai_han_mm": 0.3,
+  "nut_gioi_han_ngan_han_mm": 0.4,
+  "vong_gioi_han": [[1, 120], [3, 150], [6, 200], [24, 250], [36, 300]]
+}

@@ -1,0 +1,9 @@
+﻿ĐIỀU KHOẢN SỬ DỤNG – DamBTCT
+
+1. DamBTCT là phần mềm miễn phí, mã nguồn mở theo giấy phép MIT.
+
+2. Kết quả do phần mềm tính tự động chỉ mang tính tham khảo. Hồ sơ thiết kế phải được kỹ sư có chứng chỉ hành nghề kiểm tra, chịu trách nhiệm.
+
+3. Tác giả không chịu trách nhiệm về bất kỳ thiệt hại nào phát sinh từ việc sử dụng kết quả của phần mềm.
+
+4. Phần mềm không kèm theo nội dung các tiêu chuẩn TCVN; người dùng tự đối chiếu với bản tiêu chuẩn hợp pháp.

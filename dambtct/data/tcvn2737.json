@@ -1,0 +1,36 @@
+{
+  "_ghi_chu": "Hoạt tải tiêu chuẩn (kPa) và phần dài hạn theo TCVN 2737:2023; hệ số độ tin cậy gamma_f. Giá trị mặc định cần được đối chiếu với tiêu chuẩn gốc, có thể sửa trực tiếp file này.",
+  "trong_luong_rieng": {
+    "be_tong_cot_thep": 25.0,
+    "vua_xi_mang": 18.0,
+    "gach_dac": 18.0,
+    "gach_rong": 15.0,
+    "gach_be_tong_khi_AAC": 8.0,
+    "gach_ceramic": 20.0
+  },
+  "gamma_f": {
+    "be_tong_cot_thep": 1.1,
+    "tuong_xay": 1.1,
+    "lop_hoan_thien": 1.3,
+    "hoat_tai_duoi_2kPa": 1.3,
+    "hoat_tai_tu_2kPa": 1.2
+  },
+  "hoat_tai": {
+    "Căn hộ: phòng ngủ, phòng khách, bếp": {"tc": 1.5, "dai_han": 0.3},
+    "Phòng vệ sinh nhà ở": {"tc": 1.5, "dai_han": 0.3},
+    "Văn phòng": {"tc": 2.0, "dai_han": 1.0},
+    "Phòng học": {"tc": 2.0, "dai_han": 0.7},
+    "Nhà hàng, căng tin": {"tc": 3.0, "dai_han": 1.0},
+    "Hành lang, cầu thang, sảnh (nhà ở)": {"tc": 3.0, "dai_han": 1.0},
+    "Hành lang, cầu thang, sảnh (công cộng)": {"tc": 4.0, "dai_han": 1.4},
+    "Ban công, lô gia": {"tc": 2.0, "dai_han": 0.7},
+    "Mái bằng có sử dụng": {"tc": 1.5, "dai_han": 0.5},
+    "Mái bằng không sử dụng": {"tc": 0.75, "dai_han": 0.0},
+    "Gara ô tô con": {"tc": 5.0, "dai_han": 1.8}
+  },
+  "loai_gach": {
+    "Gạch đặc": "gach_dac",
+    "Gạch rỗng": "gach_rong",
+    "Gạch bê tông khí (AAC)": "gach_be_tong_khi_AAC"
+  }
+}
