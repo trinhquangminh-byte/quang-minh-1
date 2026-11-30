@@ -5,7 +5,7 @@ cốt thép, ván khuôn.
 
 ## Chức năng
 - **Quản lý cả công trình**: thông số chung (vật liệu, **số tầng, chiều cao tầng**) khai báo 1 lần; dán bảng từ Excel (Ctrl+V);
-  tổng hợp khối lượng, chi phí toàn công trình.
+  tổng hợp khối lượng.
 - **Dầm (v0.4)**: mỗi dầm một dòng, chỉ nhập **chiều dài nhịp** (một số, vd `6`) và nội lực tính toán
   **M nhịp, M gối, Q** lấy từ ETABS/SAP. Không cần khai báo sàn, tường, tải trọng.
 - **Cột**: bấm “Thêm cột (đủ các tầng)” → tự tạo dòng cho từng tầng theo số tầng, chiều cao tầng; điền N, Mx, My.
